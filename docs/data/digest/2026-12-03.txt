@@ -1,0 +1,412 @@
+COVERAGE INDEX: Thursday, December 3, 2026
+The 20 stories covered by the most outlets. Reprints of another outlet's story count as the original.
+
+1. US senators to grill Nvidia CEO Jensen Huang over China in first public hearing
+   Covered by 33 outlets.
+   - The Hindu: Nvidia CEO Jensen Huang faces public grilling at U.S. Senate
+   - Reuters: US senators to grill Nvidia CEO Jensen Huang over China in first public hearing
+   - CBS News: Nvidia CEO Jensen Huang testifying at public Senate hearing
+   - CBC: Nvidia CEO Jensen Huang appearing before U.S. Senate committee
+   - Dawn: Nvidia boss concedes in US Senate grilling that top chips were smuggled
+   - Le Monde (English): Nvidia CEO Jensen Huang concedes in Senate grilling that top chips were smuggled
+   - France 24: Nvidia scandal: CEO Jensen Huang questioned at Senate hearing
+   - Hindustan Times: Trump says Jensen Huang's ‘probe should end’ if no wrongdoing is found as Congress grills Nvidia CEO
+   - Axios: Jensen Huang testimony: "Possible" chips were diverted to China
+   - Washington Post: Analysis | Here’s why you should be worried about Nvidia. It’s not Jensen Huang.
+   - TASS: Nvidia shares pare losses on Nasdaq as Huang testifies before US Senate
+   - Mother Jones: The Bombshell Admissions From Jensen Huang’s Public Hearing
+   - L'Orient Today: Takeaways on Nvidia CEO Jensen Huang's grilling by US senators
+   - The Guardian: Nvidia CEO's contentious Senate hearing in three minutes – video
+   - Wall Street Journal: The Six Key Takeaways From Jensen Huang’s Capitol Hill Grilling
+   - News24: The grilling of Nvidia boss Jensen Huang: What we now know
+   - UPI: Senator says Nvidia CEO Huang 'sold out America' in panel hearing
+   - The Hill: Live updates: Jensen Huang takes fire at tense Senate Banking hearing; Trump signs over 60 pardons, commutations
+   - Philadelphia Tribune: The Latest: Senators batter Nvidia CEO Jensen Huang in bipartisan hearing on ties to China
+   - Euronews: Jensen Huang admits sexual affair with Nvidia employee at Senate hearing
+   - CNBC: ‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing
+   - Philadelphia Inquirer: Dave McCormick and Andy Kim grill Nvidia’s Jensen Huang on chip security during Senate hearing: ‘Were you even trying?’
+   - AP: Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang
+   - PBS NewsHour: 3 takeaways from Nvidia CEO Jensen Huang's Senate testimony
+   - RNZ: Key takeaways from Jensen Huang's Senate grilling on Nvidia chips scandal
+   - Fox News: Sen Tim Scott accuses Nvidia's Jensen Huang of not telling the ‘whole story’ after fiery hearing
+   - Global Times: Nvidia CEO says company's responsibility is to 'comply fully' with US policy
+   - CNN: Tim Scott calls Jensen Huang a ‘walking contradiction’
+   - New York Times: Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO
+   - CGTN: Nvidia CEO stresses company's full compliance with US policy
+   - Daily Maverick: Nvidia CEO faces ridicule and rebuke from both parties over affair scandal
+   - Xinhua: Nvidia CEO says company's responsibility is to "comply fully" with U.S. policy
+   - NBC News: Democrats and Republicans grill Nvidia CEO Jensen Huang in Senate hearing
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=0825915a85eb
+
+2. 'Do not ignore this' — Big Tech warns world to adopt advanced encryption as AI advances
+   Covered by 28 outlets.
+   - Reuters: 'Do not ignore this' — Big Tech warns world to adopt advanced encryption as AI advances
+   - The Guardian: ‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption
+   - Hindustan Times: ‘Do not ignore this’: US tech companies urge adoption of advanced encryption
+   - Axios: "Do not ignore this. Do not underestimate it." Tech giants issue urgent AI encryption warning
+   - Rappler: US tech companies urge adoption of advanced encryption ‘as soon as possible’
+   - Al Jazeera: Tech giants urge shift to post-quantum encryption after US gov’t warning
+   - News24: Tech firms issue late-night red alert about AI threat to encryption systems
+   - Stuff (NZ): Spy agencies demand massive security overhaul as AI cracks encryption
+   - Japan Times: U.S. tech firms urge adoption of advanced encryption ‘as soon as possible’
+   - NBC News: ‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat
+   - Politico Europe: Big Tech urges encryption overhaul over AI threat
+   - The National (UAE): US tech companies call for adoption of advanced encryption 'as soon as possible'
+   - Times of Israel: ‘Do not ignore this’: Tech giants issue urgent warning after undisclosed AI discoveries
+   - Daily Maverick: ‘Do not ignore this’ — US tech companies urge adoption of advanced encryption (reprint of Hindustan Times)
+   - Financial Times: Tech firms and US warn of urgent encryption threat
+   - The Verge: Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption
+   - CNN: ‘Do not ignore this.’ World’s biggest tech, AI firms urge adoption of advanced encryption
+   - New York Post: OpenAI, Anthropic, Google and Apple warn world to adopt advanced encryption as AI advances: ‘Do not ignore this’
+   - BBC: Tech companies issue urgent call for advanced security over AI threat
+   - The Independent: ‘This is not a drill’: World’s biggest tech companies release urgent warning over threat to the internet
+   - The Korea Herald: US agency says recent discoveries by AI firms pose 'significant threat' to encryption
+   - The Hill: Tech giants press for advanced encryption adoption: ‘Do not ignore this’
+   - Egypt Independent: ‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption (reprint of CNN)
+   - Al-Monitor: Big Tech’s AI encryption warning puts Middle East's digital ambitions on alert
+   - L'Orient Today: Big Tech sounds encryption alarm as AI fuels cryptosecurity fears
+   - Philadelphia Inquirer: U.S. agencies and tech giants urge cybersecurity updates as AI concerns grow
+   - ABC News: Tech and government urge action amid AI cybersecurity and encryption concerns
+   - PBS NewsHour: Tech companies issue warning on AI threats to encryption and cybersecurity
+   - Taipei Times: Big Tech sounds encryption alarm as AI fuels fears
+   - Washington Post: What to make of the urgent warnings about encryption security
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=0a0a2271f0db
+
+3. What the interrogation of Jensen Huang is really all about
+   Covered by 22 outlets.
+   - CNN: What the interrogation of Jensen Huang is really all about
+   - News24: Nvidia company lawyer contradicts CEO Jensen Huang in US Congress interview
+   - L'Orient Today: Nvidia lawyer says alleged Chinese spy sought job, contradicts CEO on key issues
+   - The Guardian: Jensen Huang accused of having ‘sold out’ US during tense Senate hearing
+   - BBC: Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker
+   - France 24: Nvidia grilled by US Congress: Top lawyer contradicts CEO Jensen Huang on key issues
+   - CNBC: Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks
+   - New York Post: Nvidia lawyer says alleged Chinese spy Alice Huang sought job, contradicts Jensen Huang on key issues
+   - Nikkei Asia: Jensen Huang makes surprise appearance at Nvidia conference in DC
+   - South China Morning Post: US senators attack Jensen Huang as he responds to questions on security risks, affairs
+   - The Independent: ‘What was the first clue, Sherlock?’ Stunned senator torches Nvidia’s Jensen Huang over China ‘spy’ affair answers
+   - NBC News: Kennedy asks Jensen Huang about 'red flags' he missed with Alice Huang
+   - New York Times: Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing
+   - The Atlantic: The Myth of Jensen Huang Is Unraveling
+   - The Verge: 9 big moments from Jensen Huang’s hearing
+   - Reason: Jensen-Huang-Hearing
+   - The Hill: Jensen Huang endures brutal hearing: 5 takeaways
+   - Taipei Times: Alleged spy sought job: Nvidia lawyer
+   - CBS News: 5 major takeaways from Jensen Huang's Senate testimony today
+   - Hindustan Times: ‘What was the first clue, Sherlock?’: Senator Kennedy grills Nvidia CEO Jensen Huang on Alice Huang affair amid spy row
+   - ABC News: Trump says he could 'very easily' change his mind on Jensen Huang
+   - Washington Post: Analysis | Five takeaways from Jensen Huang’s tense hearing with lawmakers
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=03d4e8247e63
+
+4. A third straight day of Russian daylight strikes kills 4 in Kyiv
+   Covered by 18 outlets.
+   - Meduza: Russian strike hits Kyiv shopping center, killing four and injuring seven
+   - Kyiv Independent: Russia strikes shopping center in morning attack on Kyiv, killing at least 4 in second day of terror
+   - BBC: Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv
+   - AP: A third straight day of Russian daylight strikes kills 4 in Kyiv
+   - South China Morning Post: Fresh Russian strikes kill 4 in Kyiv shopping centre
+   - Philadelphia Inquirer: A third straight day of Russian daylight strikes kills 4 at Kyiv shopping mall
+   - Reuters: Russian strike on Kyiv shopping mall kills four, after days of deadly attacks
+   - Financial Times: Russia hits Kyiv shopping centre
+   - CNN: Russian strike hits shopping center in Kyiv
+   - New York Daily News: Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say
+   - Euronews: Ukraine: CCTV captures moment Russian strike hits Kyiv shopping mall
+   - Africanews: Ukraine: CCTV captures moment Russian strike hits Kyiv shopping mall (reprint of Euronews)
+   - TASS: Russian forces hit substations in Kiev, Kiev Region powering Ukrainian defense plants
+   - Kyiv Post: Russian Strikes Hit 2 Shopping Centers in Kyiv in a Day
+   - France 24: 4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes
+   - The Hindu: 4 killed as Kyiv mall takes a direct Russian hit in third straight day of daytime strikes
+   - Taipei Times: Russian strikes on Kyiv kill four at mall
+   - CBS News: Russia kills Ukrainian civilians in shopping mall and opera attacks
+   - Hindustan Times: 5 killed as Russian fresh strikes on Ukraine hit a mall and other sites in Kyiv as war intensifies
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=0658aacbc401
+
+5. Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'
+   Covered by 16 outlets.
+   - The Hindu: Norway ruling party to axe Nobel Peace Prize committee chief
+   - Gulf News: Why is Norway dropping its Nobel Peace Prize chief?
+   - The National (UAE): Nobel Peace Prize chairman Jorgen Watne Frydnes dropped by Norwegian government
+   - BBC: Norway ousts Nobel Peace Prize chair in rare move
+   - France 24: In shock move, Norway's lawmakers oust Nobel Peace Prize chair
+   - Arab News: Trump says Nobel committee chief’s ouster proves award ‘highly political’
+   - New York Daily News: Head of Nobel Peace Prize committee won’t get second term in rare move with global implications (reprint of AP)
+   - The Guardian: Norway’s ruling party ousts Nobel peace prize chief in unprecedented move
+   - Times of Israel: In 1st, Norway effectively ousts Nobel Peace Prize panel head, drawing Trump’s praise
+   - South China Morning Post: Trump cheers ousting of Nobel committee chief, says it proves award is ‘highly political’
+   - The Hill: Trump again argues he should have won Nobel Prize in remarks on committee chief’s departure
+   - News24: Trump says Nobel committee chief's ouster proves award 'highly political' (reprint of Arab News)
+   - teleSUR: Trump Reiterates His Criticism of the Nobel Peace Prize Process
+   - Reuters: Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'
+   - Washington Post: Trump lauds Norway’s decision to replace Nobel Peace Prize committee chair
+   - Hindustan Times: Trump says Nobel Peace Prize is ‘politically controlled’ after Norway replaces committee chair
+   - DW: Norway: Nobel Peace Prize chair set to be replaced
+   - AP: Head of Nobel Peace Prize committee won't get second term in rare move with global implications
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=00d23ab2da3b
+
+6. GOP Lawmaker: Nvidia CEO “Not Truthful” in Testimony
+   Covered by 16 outlets.
+   - CNN: GOP Lawmaker: Nvidia CEO “Not Truthful” in Testimony
+   - Al Jazeera: Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake
+   - New York Times: Jensen Huang Faces Senate Grilling in First Public Testimony
+   - Fox News: Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony
+   - The Independent: Trump ally Jensen Huang faces grilling from Senate committee over Nvidia chip scandal: Live updates
+   - The Hill: Watch: Jensen Huang faces Senate grilling amid Nvidia controversy
+   - France 24: 'Explosive session': Nvidia CEO Jensen Huang grilled on national security issues
+   - NPR: What we learned from Nvidia CEO Jensen Huang's Senate testimony
+   - The Atlantic: It’s Okay! Jensen Huang Says He Learned a Lot.
+   - NBC News: 6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang
+   - CBC: NVIDIA TESTIMONY | Watch CEO Jensen Huang's full opening remarks at a U.S. Senate hearing
+   - CBS News: Nvidia's governance under scrutiny amid Jensen Huang's Senate testimony
+   - CNBC: Jensen Huang testimony shows national security commitment, Nvidia says
+   - Washington Post: AI & Tech Brief: The Jensen Huang Show
+   - Hindustan Times: Sex, smuggling, no ‘red flags’: Nvidia CEO Jensen Huang testimony highlights
+   - South China Morning Post: Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=0b346d8ab67e
+
+7. Kyiv opera house staff clear debris after Russian strike that killed longtime musician
+   Covered by 14 outlets.
+   - Hindustan Times: Russian drone-hit Ukraine opera cancels shows, musician killed
+   - Euronews: Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv
+   - France 24: Russian strike kills four in Kyiv as Ukraine launches massive drone attack
+   - Kyiv Post: Russian Attack on Kyiv Shopping Center Kills 5, Injures Dozens
+   - Africanews: Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv (reprint of Euronews)
+   - New York Times: Russian Strikes, Including on Opera House, Kill Civilians in Kyiv
+   - Politico Europe: At least 9 killed, dozens injured in Ukraine as Russia ramps up daytime attacks
+   - Kyiv Independent: Russian attacks kill 33, injure 124 across Ukraine over past day after massive daytime attack hits Kyiv
+   - The Korea Herald: Russian attacks in Kyiv and Kharkiv kill 14 people, Ukrainian officials say
+   - Ahram Online: Drone-hit Ukraine opera cancels shows, musician killed - Music - Arts & Culture
+   - AP: Kyiv opera house staff clear debris after Russian strike that killed longtime musician
+   - New York Daily News: Kyiv opera house staff clear debris after Russian strike that killed longtime musician (reprint of AP)
+   - Meduza: He played in Ukraine’s National Opera orchestra for 46 years. A Russian attack on Kyiv killed him at 80.
+   - UPI: At least 6 dead, 53 injured in Ukraine following Russian drone strikes
+   - TASS: Russian forces repel massive Ukrainian drone attack on Kherson region
+   - Reuters: Ukrainian ballerina vows to dance on after Russian drone attack
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=03fc5c42b9a5
+
+8. Germany summons Russian ambassador after Kyiv drone incident
+   Covered by 14 outlets.
+   - CNN: German embassy and Ukrainian opera center damaged in Russian attacks on Kyiv
+   - DW: Ukraine: Germany summons Russian ambassador over attack near Kyiv embassy
+   - Euronews: Footage shows German embassy in Kyiv damaged by Russian drone strike
+   - Egypt Independent: German embassy and Ukrainian opera center damaged in Russian attacks on Kyiv (reprint of CNN)
+   - Hindustan Times: Germany summons Russian ambassador after strike damages embassy in Kyiv
+   - Reuters: Germany summons Russian ambassador after Kyiv drone incident
+   - Ahram Online: Berlin summons Russian ambassador after strike damages Kyiv embassy - War in Ukraine - World
+   - CNBC: Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence
+   - Kyiv Post: Berlin Summons Russian Ambassador Day After Strike Damages Kyiv Embassy
+   - France 24: Ukraine: Projectile damages National Opera and German embassy in Kyiv
+   - The Independent: Russian strikes kill 30 across Ukraine as German embassy in Kyiv is damaged
+   - The Moscow Times: Germany Summons Russian Ambassador After ‘Provocative’ Attack Near Embassy in Kyiv
+   - TASS: Ambassador calls accusations of Russia's strikes on diplomatic missions in Kiev unfounded
+   - Arab News: Germany summons Russian ambassador after ‘provocative’ attack near its Kyiv embassy
+   - Meduza: Russia strikes Kyiv in daylight for a third straight day, hitting a mall, the National Opera, a library, and the German Embassy
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=05d21d3699c2
+
+9. Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China
+   Covered by 14 outlets.
+   - The National (UAE): Jensen Huang tells US Senate 'computers were smuggled' to China with Nvidia chips in them
+   - DW: Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain
+   - Hindustan Times: Nvidia CEO Jensen Huang says computers with its chips are being smuggled, points to supply chain leaks
+   - CNN: Jensen Huang acknowledges Nvidia chips are being smuggled
+   - Ahram Online: Nvidia's Huang acknowledges chip smuggling as US senators probe China links - International - World
+   - The Hill: Warren grills Huang over chips smuggled to China: ‘You lied to the public’
+   - The Hindu: Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain
+   - PBS NewsHour: WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled
+   - Washington Post: Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing (reprint of AP)
+   - Arab News: Nvidia chief Jensen Huang acknowledges chip smuggling in bruising Senate grilling
+   - BBC: AI chip smuggling and the other biggest revelations of Jensen Huang's week in Washington
+   - MercoPress: Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China
+   - VnExpress International: Huang acknowledges sensitive Nvidia chips being smuggled overseas
+   - CBS News: How leaks in Nvidia's supply chain may have caused AI chips to end up in China
+   - AP: Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=09f8e5f20ee8
+
+10. Nvidia CEO Jensen Huang set for first public testimony on Capitol Hill amid chip smuggling, spying row
+   Covered by 14 outlets.
+   - Hindustan Times: Nvidia CEO Jensen Huang set for first public testimony on Capitol Hill amid chip smuggling, spying row
+   - Fox News: Jensen Huang to apologize for affair, deny giving secrets to alleged Chinese spy in Senate testimony
+   - Politico: Huang takes the hot seat
+   - Mother Jones: Congress Finally Had Jensen Huang in the Hot Seat. Now It Has to Do Something.
+   - The Independent: Does Jensen Huang think we’re all stupid?
+   - NBC News: Huang in the hot seat: From the Politics Desk
+   - PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks
+   - CBS News: Watch: The most intense moments from Jensen Huang's Senate testimony
+   - Financial Times: Six crucial moments from Nvidia chief Huang’s Senate testimony
+   - The Hill: Who were the 8 advisers seated behind Huang in Senate hearing?
+   - New York Times: The Key Moment in Jensen Huang’s Senate Testimony
+   - The Guardian: The six biggest moments from Jensen Huang’s grilling in Congress
+   - CNN: GOP Senator: "I think there's a good chance" Jensen Huang lied to Congress
+   - Washington Examiner: GOP Sen. Jim Banks says ‘good chance’ Jensen Huang lied to Senate
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=19b9b187641c
+
+11. Nepal officially confirms deaths of over 3,900 missing flood victims
+   Covered by 13 outlets.
+   - TASS: Nepal officially confirms deaths of over 3,900 missing flood victims
+   - DW: Nepal declares 3,915 people dead more than three months after a flash flood devastated its Himalayan border region
+   - Xinhua: Xinhua News | Nepal declares 3,915 missing in Aug. mudslide dead
+   - Hindustan Times: Nepal declares dead 3,915 people missing in August floods, 623 foreigners among them
+   - Reuters: Nepal declares dead thousands missing since August floods
+   - ABC Australia: Nepal declares dead 'thousands' missing since August floods (reprint of Reuters)
+   - New York Post: Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates (reprint of AP)
+   - Al Jazeera: Nepal declares dead thousands of people missing after August floods
+   - AP: Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates
+   - Philadelphia Inquirer: Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates (reprint of AP)
+   - The National (UAE): Nepal declares thousands ⁠of people who went missing in August floods dead
+   - CNN: Thousands missing after Nepal’s catastrophic August floods officially declared dead
+   - New York Daily News: Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates (reprint of AP)
+   - The Guardian: Thousands missing since Nepal flood disaster declared dead
+   - RNZ: Nepal death toll jumps to 3915 from August flood: disaster authority
+   - Taipei Times: Nepal declares dead 3,915 people missing after flood
+   - The Independent: Nepal declares thousands missing in floods dead, clearing way for financial aid
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=145074943560
+
+12. Crypto prices tumble as US tech companies warn on quantum security
+   Covered by 13 outlets.
+   - Reuters: Crypto prices tumble as US tech companies warn on quantum security
+   - Dawn: Crypto prices sink as US tech companies sound quantum-security alarm
+   - TASS: Price of Bitcoin down by more than 5% below $56,000
+   - Hindustan Times: Bitcoin price falls below $60,000 as AI stock sell-off hits crypto; analysts remain bullish
+   - Financial Times: Bitcoin tumbles as NSA warning sparks crypto security fears
+   - CNBC: Bitcoin plunges 11% as quantum security worries grow
+   - Gulf News: Bitcoin falls towards $56,000 as quantum-security fears rattle crypto markets
+   - Euronews: Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography
+   - DW: Bitcoin, crypto shares tumble after AI giants' encryption warning
+   - The Hill: Bitcoin tumbles after cryptography upgrade warning
+   - CNN: Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto
+   - UPI: Crypto prices drop after NSA, tech giants urge improved security
+   - RNZ: Bitcoin slumps as AI raises security fears
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=34c63715b00d
+
+13. Gaza storm floods over 20,000 displacement tents
+   Covered by 12 outlets.
+   - Al Jazeera: Five-year-old boy drowns in Gaza as winter storm floods worsen
+   - The National (UAE): Five-year-old drowns and 22,500 tents damaged in Gaza floods
+   - Al-Monitor: In battered tent, Gaza father struggles to shelter family from winter rains
+   - Xinhua: Gaza storm floods over 20,000 displacement tents
+   - CBS News: Gazans face grim winter as tents flood, Trump's peace plan stalls
+   - Middle East Eye: Six-year-old drowns in flooded pool as Gaza is hammered by storms
+   - France 24: Heavy rain floods tents, schools, hospitals in war-battered Gaza
+   - DW: Gaza's embattled population struck by rains, winds
+   - The New Arab: Palestinian boy drowns as winter storms batter devastated Gaza
+   - Arab News: Child in Gaza drowns in rainwater as second storm in a month floods tents
+   - Euronews: Gaza: Thousands of families battle floodwaters as humanitarian crisis deepens
+   - Africanews: Gaza: Thousands of families battle floodwaters as humanitarian crisis deepens (reprint of Euronews)
+   - Drop Site News: Five-Year-Old Palestinian Child Dies of Drowning as Winter Storms Flood Gaza
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=056c1edb7f40
+
+14. (3rd LD) N. Korea's Kim wraps up state visit to China: Beijing
+   Covered by 12 outlets.
+   - CGTN: Wang Huning accompanies DPRK top leader on visit to Tianjin
+   - Japan Times: How Xi gave Kim Jong Un the same red carpet treatment as Trump
+   - Yonhap: (3rd LD) N. Korea's Kim wraps up state visit to China: Beijing
+   - AP: Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit
+   - Philadelphia Inquirer: Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit (reprint of AP)
+   - Hindustan Times: North Korea’s Kim Jong Un tours China’s Tianjin, takes cruise as he wraps up first state visit in 15 years
+   - TASS: North Korean leader concludes state visit to China — Chinese MFA
+   - DW: Kim Jong Un signals focus on economic development during China visit
+   - teleSUR: Kim Jong-un Wraps Up China Visit as Both Sides Pledge Stronger Cooperation
+   - Euronews: China: Kim Jong Un concludes state visit with economic tour of Tianjin
+   - Africanews: China: Kim Jong Un concludes state visit with economic tour of Tianjin (reprint of Euronews)
+   - The Korea Herald: Kim Jong-un takes in Tianjin sights during China visit
+   - The Diplomat: What Did Kim Jong Un Win in Beijing?
+   - Global Times: DPRK top leader Kim Jong Un visits Tianjin Port
+   - New York Daily News: Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit (reprint of AP)
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=0c2ff46947af
+
+15. Syrian officers killed in training accident in Saudi Arabia
+   Covered by 12 outlets.
+   - The National (UAE): Syrian officers killed in accident during military exercise in Saudi Arabia
+   - The New Arab: Several Syrian officers killed in military exercise in Saudi
+   - Arab News: Syrian officers killed in accident during joint naval exercise in Saudi Arabia
+   - Xinhua: Syrian officers killed in training accident in Saudi Arabia
+   - Ahram Online: Syrian officers killed in accident during military drills in Saudi Arabia - Region - World
+   - Times of Israel: Syrian navy chief killed in Houthi strike on Saudi base amid conflict with rebel group
+   - Dawn: Saudi Arabia's highest military award conferred on naval chief: ISPR
+   - TASS: Syria’s Navy commander killed in accident during naval exercise in Saudi Arabia — TV
+   - Al-Monitor: Syrian naval chief, others killed in Saudi Arabia: What to know
+   - AP: Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say
+   - Wall Street Journal: Head of Syrian Navy, 3 Others Die in Incident at Saudi Military Base
+   - NBC News: Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say (reprint of AP)
+   - Middle East Eye: Why was Syria's navy chief in Saudi Arabia and what does his death mean for the Yemen war?
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=175dc6efc81f
+
+16. How Warren Buffett made philanthropy the billionaire endgame
+   Covered by 12 outlets.
+   - Reuters: How Warren Buffett made philanthropy the billionaire endgame
+   - The Dispatch: Warren Buffett Showed Left and Right Why Capitalism Works
+   - Philadelphia Inquirer: What happens to Warren Buffett’s vast wealth?
+   - New York Times: I’m Warren Buffett’s Son. How Much Does One Person Need?
+   - Nikkei Asia: How Warren Buffett became an oracle of Asian investment
+   - Kathmandu Post: How Warren Buffett made philanthropy the billionaire endgame (reprint of Reuters)
+   - CNBC: What will happen to Warren Buffett’s $158 billion fortune?
+   - The Atlantic: You, Too, Can Invest Like Warren Buffett
+   - The Guardian: Warren Buffett obituary
+   - AP: He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life
+   - Philadelphia Tribune: He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life (reprint of AP)
+   - Taipei Times: Warren Buffett’s powerful lessons will continue on
+   - Times of Israel: A Handshake and a Jar of Oil: What Warren Buffett Can Teach Us About Chanukah
+   - National Review: The Mixed Legacy of Warren Buffett
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=1fda43baaafc
+
+17. Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say
+   Covered by 12 outlets.
+   - Philadelphia Inquirer: Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill
+   - Washington Post: Nvidia's top lawyer contradicts CEO Jensen Huang testimony in widening inquiry
+   - Houston Chronicle: Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill (reprint of Philadelphia Inquirer)
+   - NBC News: Lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted CEO Jensen Huang’s testimony
+   - Euronews: Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens
+   - Times of Israel: Jensen Huang to testify publicly before Senate committee as Nvidia scrutiny deepens
+   - Bloomberg: Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say
+   - France 24: Nvidia's top lawyer contradicts Huang testimony in widening inquiry
+   - New York Times: Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say
+   - Reuters: Key takeaways from Nvidia's testimony in Congress
+   - CBS News: Jensen Huang faces intense, dramatic grilling by both sides on Capitol Hill
+   - CNN: Jensen Huang Congressional testimony supercut
+   - Hindustan Times: Jensen Huang’s testimony will not get Congress off his back
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=26e0392f213f
+
+18. Trump denies report he is considering replacing Defense Secretary Hegseth
+   Covered by 11 outlets.
+   - Washington Post: Trump has asked allies about who could replace Hegseth at the Pentagon
+   - CGTN: Trump denies report he's looking to replace Pentagon ​chief Hegseth
+   - Ahram Online: Trump calls report of plans to sack Defense Secretary Hegseth 'FALSE' - International - World
+   - Dawn: Trump denies report claiming he is planning to sack Pentagon chief Hegseth
+   - South China Morning Post: Trump denies planning to sack ‘Bad Ass’ defence chief Hegseth
+   - Arab News: Trump says Iran war ‘going well’ and denies planning to sack Hegseth
+   - The Guardian: Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary | Trump administration
+   - Times of Israel: Trump denies reported plan to sack ‘bad ass’ Hegseth as defense secretary
+   - The New Arab: Trump denies planning to sack 'Bad Ass' Pentagon chief Hegseth
+   - Xinhua: Trump denies report he is considering replacing Defense Secretary Hegseth
+   - Global Times: Trump denies report he is considering replacing Defense Secretary Hegseth (reprint of Xinhua)
+   - The Hill: Panetta calls Hegseth a ‘liability,’ urges Trump to ‘take action to replace him’
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=00c2d26bfdf3
+
+19. China says ‘not aware of specifics’ after Jensen Huang admits Nvidia chips were smuggled into Beijing
+   Covered by 11 outlets.
+   - Hindustan Times: China says ‘not aware of specifics’ after Jensen Huang admits Nvidia chips were smuggled into Beijing
+   - The Hill: Read: Huang testimony to Senate Banking Committee
+   - CBS News: Read Nvidia CEO Jensen Huang's opening statement to the Senate
+   - Washington Post: Read Jensen Huang’s opening statement to the Senate Banking Committee
+   - France 24: Nvidia CEO Huang's public hearing reveals new details on timeline discrepancies
+   - Euronews: Nvidia CEO admits chip smuggling overseas during US Senate hearing
+   - El País (English): Jensen Huang admits Nvidia chips were smuggled into China
+   - Times of Israel: In bruising US Senate hearing, Nvidia CEO admits firm’s AI chips smuggled to China
+   - New York Times: Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing
+   - Philadelphia Inquirer: Senators rebuke Nvidia’s Huang in combative 3-hour hearing
+   - PBS NewsHour: Nvidia CEO grilled over chip smuggling, alleged spy ties and national security
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=083b773ff7c7
+
+20. Nvidia CEO said he was not 'in love' with Alice Huang during affair
+   Covered by 11 outlets.
+   - NPR: Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks
+   - NBC News: Jensen Huang is set to testify again as the Nvidia saga snowballs
+   - Washington Post: Where in the world is Alice Huang?
+   - The Hill: Huang to tell senators he ‘did not see clearly’ Nvidia’s role in geopolitics
+   - France 24: REPLAY: Nvidia CEO Jensen Huang testifies before US Congress
+   - Hindustan Times: Nvidia CEO Jensen Huang says Alice Huang affair ended by early 2026, Trump called twice after departure, in tough Congress hearing
+   - The Verge: Congress to Jensen: Seriously?
+   - Mother Jones: Go Ask Alice: Jensen Huang Claims Ignorance of His Lover’s Chinese Intelligence Ties
+   - Reuters: Nvidia CEO said he was not 'in love' with Alice Huang during affair
+   - CBS News: Lawmakers fell short in questioning of Jensen Huang, tech writer says
+   - Fox News: Jensen Huang tells Congress 'I don't remember' as senators question him on alleged Chinese spy ties
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-03&c=09ae8b373745
