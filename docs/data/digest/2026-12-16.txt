@@ -1,0 +1,443 @@
+COVERAGE INDEX: Wednesday, December 16, 2026
+The 20 stories covered by the most outlets. Reprints of another outlet's story count as the original.
+
+1. Four states sue AI companies to require safety measures before release of ‘high-risk’ models
+   Covered by 21 outlets.
+   - NPR: States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks
+   - CNN: States sue AI companies to block ‘out-of-control’ models
+   - Axios: States sue OpenAI, Anthropic, other labs to halt frontier AI development
+   - New York Daily News: Four states sue AI companies to require safety measures before release of ‘high-risk’ models (reprint of AP)
+   - The Guardian: Four states sue US and Chinese AI giants in demand for safety oversight
+   - Hindustan Times: OpenAI, Anthropic, Google and Meta among 10 AI companies sued by four US states over safety risks
+   - Dawn: Four US states sue American, Chinese AI giants, demand independent safety oversight (reprint of Reuters)
+   - The Hindu: Four U.S. states sue American, Chinese AI giants, demand independent safety oversight
+   - PBS NewsHour: 4 states sue AI companies for more safety measures before 'high-risk' technology is released
+   - The Hill: States sue to stop advanced AI development
+   - CBC: AI companies sued by 4 states over ‘ultrahazardous activity’
+   - The Jerusalem Post: Four US states sue American, Chinese AI giants, demand independent safety oversight (reprint of Reuters)
+   - AP: Four states sue AI companies to require safety measures before release of ‘high-risk’ models
+   - Philadelphia Inquirer: Four states sue AI companies to require safety measures before release of ‘high-risk’ models (reprint of AP)
+   - Philadelphia Tribune: Four states sue AI companies to require safety measures before release of ‘high-risk’ models (reprint of AP)
+   - CBS News: 4 states sue AI companies to halt "high-risk AI models"
+   - Reuters: Four US states sue American, Chinese AI giants, demand independent safety oversight
+   - Washington Post: States sue OpenAI, other AI firms alleging they launched dangerous technology
+   - ABC Australia: US states sue AI giants over 'high-risk' models
+   - Gulf News: Four US states sue OpenAI, Anthropic, Google and Meta, seeking independent AI safety reviews
+   - Baltimore Sun: Democratic, Republican attorneys general sue to stop new AI model development
+   - CNBC: Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns
+   - El País (English): Several US states sue AI companies over ‘ultrahazardous’ activities
+   - UPI: 4 states sue U.S., Chinese AI companies demanding safety
+   - New York Times: States Sue A.I. Companies Over ‘Ultrahazardous Activity’
+   - NDTV: OpenAI, Anthropic, Google, Meta, SpaceX Sued By 4 US States Over Safety Risks
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=0046e57326c8
+
+2. Death toll from Israeli shelling of UN post in Syria rises to four — TV
+   Covered by 18 outlets.
+   - The New Arab: Tankers attacked in Gulf; Israeli forces kill UN staff in Syria
+   - Haaretz: Four Nepalese UN peacekeepers killed by IDF artillery fire in southern Syria
+   - Al Jazeera: At least two peacekeepers killed as Israeli fire hits UN post in Syria
+   - The National (UAE): At least two killed as Israeli shell 'inadvertently' hits UN site in southern Syria
+   - CNN: Israeli artillery fire kills 2 UN peacekeepers in Syria, official says
+   - Times of Israel: Death toll from errant Israeli shelling of UN post in Syria rises to 3
+   - France 24: Israeli military 'inadvertently' hit UN post in Syria, killing two peacekeepers
+   - DW: UN peacekeepers from Nepal killed in Israeli strike in Syria
+   - South China Morning Post: Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers
+   - Middle East Eye: Death toll from Israeli strike on UN peacekeepers rises to three
+   - The Independent: Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers (reprint of South China Morning Post)
+   - Baltimore Sun: Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers (reprint of South China Morning Post)
+   - BBC: Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says
+   - Philadelphia Inquirer: Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers (reprint of South China Morning Post)
+   - Kathmandu Post: Three Nepali peacekeepers killed in Israeli strike on UN post in Syria
+   - TASS: Death toll from Israeli shelling of UN post in Syria rises to four — TV
+   - UPI: Israeli artillery shell kills 4 U.N. peacekeepers in Syria
+   - RT: Israeli shelling kills at least four UN peacekeepers in Syria
+   - Fox News: Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers
+   - Euronews: Death toll from Israel's 'accidental strike' on UN outpost in Syria rises to four, UN says
+   - Reuters: Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria
+   - Al-Monitor: Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria (reprint of Reuters)
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=05c52d4a8b18
+
+3. IN BRIEF: Russia, Ukraine swap 502 POWs each on second day of exchange
+   Covered by 18 outlets.
+   - NPR: Russia and Ukraine say they've exchanged 500 prisoners from each side
+   - Philadelphia Tribune: AP News Summary at 2:10 a.m. EST
+   - The Korea Herald: Russia, Ukraine swap 500 POWs in first part of 'largest' exchange
+   - Ahram Online: Russian strikes on Kyiv kill seven, as prisoner exchange in Belarus underway - War in Ukraine - World
+   - The Moscow Times: Russia and Ukraine Begin Second Day of Major POW Exchange
+   - CBC: Russia, Ukraine begin what is expected to be largest POW exchange of the war
+   - South China Morning Post: Kushner hails ‘great breakthrough’ as Russia, Ukraine exchange more POWs
+   - Euronews: Ukraine-Russia prisoner exchange ends in Belarus overseen by US envoys
+   - Kyiv Independent: 'Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war
+   - TASS: IN BRIEF: Russia, Ukraine swap 502 POWs each on second day of exchange
+   - Meduza: Russia and Ukraine complete largest prisoner exchange of the war
+   - The National (UAE): UAE and US mediation secures second round of Russia-Ukraine prisoner exchanges
+   - Africanews: Russia and Ukraine exchange 1,000 prisoners in largest swap of nearly five-year war
+   - Xinhua: Ukraine, Russia exchange 502 POWs on second day of largest swap
+   - Arab News: Russia, Ukraine swap 502 POWs each on second day of war’s biggest exchange
+   - New York Post: Prisoners of war expose Putin’s absolute barbarity in Ukraine
+   - CBS News: Inside largest Ukraine-Russia prisoner swap since war began
+   - Japan Times: Hundreds freed in second part of major Russia-Ukraine POW swap
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=10433840d64a
+
+4. Israeli artillery shell strikes UN facility in southern Syria
+   Covered by 17 outlets.
+   - Arab News: Israeli military strike kills two UN peacekeepers at a UN facility in Syria
+   - AP: Israeli artillery shell strikes UN facility in southern Syria
+   - Middle East Eye: Israel kills two peacekeepers in strike on UN facility in Syria
+   - TASS: Two peacekeepers killed, ten hurt as Israeli projectile accidentally hits UN post in Syria
+   - Dawn: Israeli strike kills 2 Nepalese peacekeepers at UN facility in Syria, injures 12 others
+   - ABC Australia: Israeli strike on UN facility in Syria kills two peacekeepers
+   - Hindustan Times: Israeli shelling kills 3 Nepali UN peacekeepers in Syria; Indian soldiers safe
+   - Reuters: Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says
+   - Times of Israel: Errant Israeli shell hits UN site in Syria, IDF says, killing 4 Nepalese peacekeepers
+   - The Guardian: Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria
+   - Al-Monitor: Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says (reprint of Reuters)
+   - NDTV: 3 Nepalese UN Peacekeepers In Syria Killed In Israeli Shelling, Indian Soldiers Safe
+   - Euronews: Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others
+   - Ahram Online: Israeli strike in Syria killed two Nepalese peacekeepers, 12 injured: UN chief - Region - World
+   - Baltimore Sun: Israel says a shell inadvertently strikes a UN facility in southern Syria; 2 people killed
+   - Le Monde (English): Israel kills four UN peacekeepers in 'accidental' strike in Syria
+   - Al Jazeera: Outrage after Israeli strike on UN facility in Syria kills four
+   - Gulf News: 4 Nepalese UN peacekeepers killed in Israeli strike in Syria — Eisenkot expresses 'deep regret', orders probe
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=02033e7bb950
+
+5. Russia, Ukraine complete 1,002-for-1,002 prisoner swap
+   Covered by 17 outlets.
+   - RT: US presidential envoys attend Ukraine prisoner swap (VIDEOS)
+   - Euronews: Russia-Ukraine prisoner exchange continues with 3,404 releases planned
+   - Africanews: Russia-Ukraine prisoner exchange continues with 3,404 releases planned (reprint of Euronews)
+   - NBC News: Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine
+   - CNN: Witkoff and Kushner reflect on meeting Ukrainian and Russian prisoners during swap in Belarus
+   - Politico Europe: Ukraine and Russia swap more than 1,000 prisoners as Kushner and Witkoff look on
+   - BBC: US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap
+   - Wall Street Journal: U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War
+   - Xinhua: Russia, Ukraine complete 1,002-for-1,002 prisoner swap
+   - ABC News: Witkoff, Kushner oversee Russia-Ukraine prisoner exchange
+   - Reuters: Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner
+   - New York Times: Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap
+   - CBS News: Kushner, Witkoff meet with Russian and Ukrainian officials on second day of prisoner swap
+   - The Guardian: Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange
+   - The Hill: Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war
+   - Kyiv Post: Trump Envoys Tout Prisoner Swap, Dodge Russia’s War Responsibility
+   - TASS: Trump thanks Putin following prisoner exchange between Russia, Ukraine
+   - The Hindu: U.S. envoys Kushner, Witkoff confront limits of diplomacy in Ukraine
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=053aac36e03f
+
+6. Russia-Ukraine | Breaking News & Live Updates
+   Covered by 17 outlets.
+   - BBC: Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
+   - Euronews: Trump says his 'gut' tells him Zelenskyy doesn't want deal to end war but Putin does
+   - CNBC: ‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not
+   - The Independent: Ukraine-Russia war latest: Trump claims only his ‘friend’ Putin wants peace in divisive end to G20
+   - AP: Russia-Ukraine | Breaking News & Live Updates
+   - Ahram Online: Trump says his 'gut' tells him Zelenskyy doesn't want a deal to end war but Putin does - War in Ukraine - World
+   - The Guardian: Ukraine war briefing: Zelenskyy says he would step down if it would help end the war
+   - Africanews: Ukraine: Trump says Zelenskyy doesn't want deal to end war with Russia
+   - Al Jazeera: Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?
+   - Arab News: Kushner calls on Russia, Ukraine, Europe to ‘take some risks’ to end war
+   - Washington Post: ‘It takes two to tango’: Trump says Putin wants to end Ukraine war and Zelensky doesn’t
+   - Meduza: Putin’s deadline to seize Donbas slips to mid-2027, Bloomberg reports. Kyiv says he doesn’t want peace.
+   - NDTV: European Council Chief Says India Can Help Push Russia To End Ukraine War
+   - Kyiv Post: ‘Trump Is Taking Putin’s Side’: Zelensky Hits Back as Europe Rallies Behind Ukraine
+   - Hindustan Times: 'Taking Russia's side': Zelensky says Trump's claim that Putin wants peace but Ukraine doesn't is 'nonsense'
+   - Kyiv Independent: 'These are dangerous signals' — Zelensky slams Trump for saying Kyiv doesn't want peace
+   - CNN: Corruption, AI and the Russia-Ukraine war: These are the takeaways from the G20 summit
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=07720151fec4
+
+7. Takeaways from the G20 summit: Putin by video, the AI divide and Trump’s bromance with Xi
+   Covered by 17 outlets.
+   - CNN: The one real, significant shift from Trump’s G20 summit
+   - CGTN: Xi Jinping's key quotes on innovation at G20 summit in Miami
+   - Dawn: G20 leaders diverge from Trump before he dines with Xi
+   - Africanews: G20 summit ends with leaders divided on climate, trade, and AI regulation
+   - The Wire (India): Putin by Video, the AI Divide and Trump’s Bromance with Xi: Takeaways From the G20 Summit
+   - CBC: G20 leaders put differences with Trump on full display at summit
+   - Ahram Online: Has the G20 become the ‘Group of Trump’? Takeaways from the Miami summit: AP - International - World
+   - AP: Takeaways from the G20 summit: Putin by video, the AI divide and Trump’s bromance with Xi
+   - New York Times: At the G20 Summit
+   - NBC News: Trump Meets With China’s Xi Jinping as G20 Summit Wraps Up
+   - Egypt Independent: Leaders get increasingly blunt to Trump’s face at G20
+   - Reason: zumaamericasfiftyseven086133
+   - TASS: Europe loses its former clout at G20 summit — media
+   - Al Jazeera: Beyond politics: Viral moments from this year’s G20 summit
+   - South China Morning Post: Xi Jinping leaves for China from Miami as G20 summit concludes
+   - The Independent: Voices: This G20 was the most depressing summit for women yet
+   - The Hill: Top Oversight Democrat claims Trump ‘is profiting’ from G20 summit
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=22fa52762baa
+
+8. China's Xi Jinping says Donald Trump told him the US could export more computing chips to China
+   Covered by 16 outlets.
+   - South China Morning Post: Xi, Trump talk chip exports and Taiwan at dinner: our G20 takeaways
+   - Hong Kong Free Press: Xi Jinping, Donald Trump agree to cooperate in semiconductor sector – Chinese state media
+   - Financial Times: China says Trump and Xi agreed to ‘co-operate’ on chips
+   - CNBC: Trump tells Xi U.S. is willing to export more chips to China, Xinhua says
+   - AP: China's Xi Jinping says Donald Trump told him the US could export more computing chips to China
+   - Stuff (NZ): China's Xi Jinping says Donald Trump told him the US could export more computing chips to China (reprint of AP)
+   - CNN: Trump told Xi he was ‘willing to export’ more chips to China, Beijing’s foreign ministry says
+   - NBC News: Chips and Taiwan: What China says Trump told Xi at their G20 dinner
+   - Hindustan Times: ‘Win-win outcomes’, Beijing says Trump open to more chip exports to China as Xi Jinping talks focus on technology
+   - Ars Technica: China says Donald Trump and Xi Jinping agreed to "cooperate" on chips
+   - PBS NewsHour: China's Xi Jinping says Trump told him the U.S. could export more computing chips to China
+   - New York Daily News: China’s Xi Jinping says Donald Trump told him the US could export more computing chips to China (reprint of AP)
+   - Philadelphia Inquirer: China's Xi Jinping says Donald Trump told him the US could export more computing chips to China (reprint of AP)
+   - Philadelphia Tribune: China's Xi Jinping says Donald Trump told him the US could export more computing chips to China (reprint of AP)
+   - The Hill: Trump told Xi US ‘willing to export more chips to China,’ Beijing says
+   - New York Times: China Fends Off Another Push to Curb Its Cheap Exports
+   - ABC News: Trump tells Xi that US is willing to export more chips to China: Chinese state media
+   - NDTV: China Says Trump Told Xi US Willing To Export More Chips To Beijing
+   - CBS News: What we know about Trump's conversation with China's Xi Jinping on AI safety
+   - Japan Times: China says Trump vowed to ‘cooperate’ on chips at dinner with Xi
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=02f048ed69ad
+
+9. UK's Burnham to extend BBC licence fee to all households at lower rate
+   Covered by 16 outlets.
+   - The Guardian: BBC to be funded by all households regardless of whether they use the broadcaster
+   - Reuters: UK's Burnham to extend BBC licence fee to all households at lower rate
+   - The Independent: Burnham to replace BBC licence fee with £150 annual levy paid by every household
+   - Punch: UK proposes compulsory £150 BBC licence fee for all households
+   - South China Morning Post: Burnham floats US$191 fee on all UK households to fund cash-strapped BBC
+   - VnExpress International: UK govt proposes fee on all households to fund BBC
+   - Euronews: Every UK household to pay for BBC under Burnham's licence fee overhaul
+   - Politico Europe: Burnham opts for household levy to rescue troubled BBC
+   - The Hindu: U.K. plans to charge every household to fund BBC
+   - The National (UAE): Britain to impose BBC charge for all households to protect 'national institution'
+   - New York Daily News: The UK plans to charge every household to fund the BBC (reprint of AP)
+   - AP: The UK plans to charge every household to fund the BBC
+   - Philadelphia Inquirer: The UK plans to charge every household to fund the BBC (reprint of AP)
+   - Kathmandu Post: Britain to make all households pay 150 pounds a year for BBC
+   - RT: UK to force every household to pay for BBC
+   - BBC: New BBC licence fee plan for every household set out by culture secretary
+   - Washington Examiner: UK unveils reduced BBC license fee after scrapping streaming tax
+   - Al Jazeera: BBC to be funded by all UK households under reduced TV licence fee
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=0e4c58822bd0
+
+10. India and the EU sign ‘mother of all deals’ as they build trade partnerships away from the US
+   Covered by 16 outlets.
+   - Politico Europe: What Europe wins from its big India deal
+   - Al Jazeera: Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?
+   - Euronews: Europe Today: India's Modi in Brussels to sign 'mother of all trade deals'
+   - The Wire (India): Congress, Left Parties Say India-US Trade Deal Mortgages Indias Interests, Seek Parliamentary Scrutiny
+   - National Review: Trump’s One-Sided Trade Deals
+   - Ahram Online: What you need to know about the new India-US trade deal - Economy - Business
+   - The National (UAE): Indian Prime Minister Modi in Brussels to seal EU trade deal
+   - Democracy Now: "There's Nothing in It for India": Economist Jayati Ghosh on Trump's $500B Trade Deal with Modi
+   - DW: India-US trade deal: What's at stake for the Indian economy?
+   - RT: India and EU sign ‘mother of all deals’
+   - AP: India and the EU sign ‘mother of all deals’ as they build trade partnerships away from the US
+   - The Independent: India and the EU sign 'mother of all deals' as they build trade partnerships away from the US (reprint of AP)
+   - Philadelphia Inquirer: India and the EU sign 'mother of all deals' as they build trade partnerships away from the US (reprint of AP)
+   - Dawn: EU, India formally sign 'mother of all' trade deals
+   - NDTV: India-EU Trade Deal Live Updates: PM Modi Signs "Mother Of All Deals" In Brussels
+   - New York Daily News: India and the EU sign ‘mother of all deals’ as they build trade partnerships away from the US (reprint of AP)
+   - Wall Street Journal: EU, India Sign ‘Mother of All Deals’ to Boost Trade
+   - CNA: India and the EU sign 'mother of all deals' as they build trade partnerships away from the US (reprint of AP)
+   - CBC: U.S. has 'internal work' to do before interim trade deal can be reached, minister says
+   - France 24: EU, India sign 'mother of all trade deals'
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=1092941b2374
+
+11. Stolen Nvidia chips worth $200 million recovered in southern California
+   Covered by 16 outlets.
+   - Hindustan Times: Police in Fontana recover over $200 million in Nvidia chips in stolen tractor-trailers; 2 men arrested
+   - New York Times: Stolen Nvidia Chips Worth $200 Million Are Recovered in California
+   - The Verge: Over $200 million of stolen Nvidia chips recovered from cargo heist
+   - UPI: Stolen Nvidia chips worth $200 million recovered in southern California
+   - Los Angeles Times: $200 million in Nvidia chips found inside stolen tractor trailer in the Inland Empire
+   - PBS NewsHour: Police pursuing a fleeing tractor-trailer discover an estimated $200 million in stolen Nvidia chips
+   - Washington Examiner: Over $200 million in stolen Nvidia chips recovered from trailers in California
+   - CNBC: $200 million worth of Nvidia chips found in stolen tractor-trailers in California
+   - ABC News: $200M in stolen Nvidia chips recovered in California, police say
+   - AP: California police chase uncovers more than $200M worth of stolen Nvidia chips
+   - Philadelphia Inquirer: California police chase uncovers more than $200M worth of stolen Nvidia chips (reprint of AP)
+   - Philadelphia Tribune: California police chase uncovers more than $200M worth of stolen Nvidia chips (reprint of AP)
+   - South China Morning Post: US police chase uncovers US$200 million worth of stolen Nvidia chips
+   - The Hill: California authorities recover $200M in stolen Nvidia chips
+   - Reuters: California police nab more than $200 million in stolen Nvidia chips
+   - Washington Post: Stolen Nvidia chips worth $200M recovered in California cargo-theft bust
+   - Houston Chronicle: California police chase uncovers more than $200M worth of stolen Nvidia chips (reprint of AP)
+   - CNA: California police nab more than US$200 million in stolen Nvidia chips
+   - DW: $200 million of Nvidia chips found in stolen trucks in California
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=14dd51301473
+
+12. US Supreme Court to hear Trump administration appeal of his loss in E. Jean Carroll case
+   Covered by 16 outlets.
+   - CNN: Supreme Court to review Trump’s appeal of $83M verdict for E. Jean Carroll
+   - NBC News: Supreme Court to take up E. Jean Carroll case
+   - New York Daily News: Supreme Court will hear Trump appeal of $83M E. Jean Carroll verdict
+   - The Guardian: Supreme court to review $83m verdict that Trump defamed E Jean Carroll
+   - CBS News: Supreme Court agrees to review appeal of E. Jean Carroll defamation case against Trump
+   - Reuters: US Supreme Court to hear Trump administration appeal of his loss in E. Jean Carroll case
+   - UPI: Supreme Court to hear Trump appeal of E. Jean Carroll judgment
+   - BBC: US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case
+   - Axios: SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment
+   - Philadelphia Inquirer: Supreme Court will hear Trump’s appeal of $83 million E. Jean Carroll payment
+   - CNBC: Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case
+   - Washington Post: Supreme Court to hear Trump’s bid to toss $83M judgment in E. Jean Carroll case
+   - Baltimore Sun: Supreme Court to review $83M defamation judgment Carroll won against Trump
+   - DW: US Supreme Court to hear Trump appeal in E. Jean Carroll case
+   - ABC News: SCOTUS will hear Trump administration's appeal of E. Jean Carroll defamation suit
+   - PBS NewsHour: News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=40de644c8ea1
+
+13. Nvidia CEO Huang acknowledged more affairs with foreigners, sources say
+   Covered by 15 outlets.
+   - Japan Times: Nvidia’s Huang admitted to sex with more foreign women, report says
+   - Reuters: Nvidia CEO Huang acknowledged more affairs with foreigners, sources say
+   - NDTV: Jensen Huang Admits To More Affairs With Foreign Women. One Was From Taiwan
+   - France 24: Nvidia CEO Jensen Huang acknowledges more affairs: NYT
+   - News24: Nvidia CEO admits to more affairs with foreign women
+   - Dawn: Nvidia CEO Jensen Huang acknowledges more affairs: NYT (reprint of France 24)
+   - Nation (Kenya): Nvidia CEO Huang acknowledged more affairs with foreigners
+   - Ahram Online: Nvidia CEO Jensen Huang acknowledges more affairs: NYT - International - World
+   - The Hindu: Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report
+   - CNN: Jensen Huang admits to having sex with more foreign women
+   - NBC News: Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say
+   - UPI: Nvidia CEO Jensen Huang admits to relations with more foreign women
+   - ABC Australia: Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'
+   - Stuff (NZ): Nvidia boss Jensen Huang admits to affairs with more foreign women
+   - The Guardian: Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’
+   - CBS News: Details on new reporting that Jensen Huang admitted to sex with other foreign nationals
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=0671a56dbcbf
+
+14. Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent
+   Covered by 15 outlets.
+   - Times of Israel: Eisenkot: Attacks on Arabs during protest last night crossed red line; we will not allow anarchy in the streets
+   - Hindustan Times: Israel PM Eisenkot vows to crack down on 'racist' violence targeting Arab Israelis amid anti-government protests
+   - Haaretz: Eisenkot: Racist assault of Arabs in Jerusalem protest 'crossed red line'
+   - Ahram Online: Israel PM vows crackdown on 'racist' anti-Arab protests - Region - World
+   - DW: Israel's Eisenkot vows crackdown after attacks on Arab motorists
+   - Reuters: Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent
+   - Rappler: Israeli PM Eisenkot vows crackdown as ‘racist’ anti-government protests turn violent (reprint of Reuters)
+   - L'Orient Today: Eisenkot vows crackdown on 'racist' anti-Arab protests
+   - NBC News: Racist violence targeting Arabs at Jerusalem protest tests Israel’s new government
+   - Dawn: Israel PM Eisenkot vows crackdown after 'racist' anti-Arab riot
+   - Middle East Eye: 'A hunt against Arabs': Israeli anti-government protesters attack Palestinians in Jerusalem
+   - BBC: Israel PM condemns 'racist' attacks on Arabs at anti-government protest
+   - The Hindu: Israel PM vows crackdown after 'racist' anti-Arab riot
+   - The New Arab: Palestinians targeted in Jerusalem by racist Israeli protesters
+   - Philadelphia Inquirer: Eisenkot condemns attacks on Arabs in anti-government protests in Israel
+   - Al Jazeera: Arabs bear the brunt of anti-govt protests in Israel
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=078d750e68e0
+
+15. An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis
+   Covered by 15 outlets.
+   - DW: US: ICE agent who killed Alex Pretti charged with murder
+   - The Jerusalem Post: Minnesota charges US Border Patrol agent with murder in Alex Pretti killing
+   - AP: An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis
+   - Philadelphia Inquirer: An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis (reprint of AP)
+   - Philadelphia Tribune: An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis (reprint of AP)
+   - NPR: Border Patrol agent charged with murder in killing of Alex Pretti
+   - The Hill: Frey: Murder charges in Alex Pretti shooting ‘not enough’
+   - New York Daily News: Schumer hails the charging of Border Patrol agent in Alex Pretti killing
+   - CNN: Arrest warrant issued for U.S. border agent charged in Alex Pretti killing
+   - Washington Examiner: Democrats declare lawfare against the Border Patrol agent who shot Alex Pretti
+   - Taipei Times: US border agent charged with murder
+   - Reason: Alex-Pretti-protest-signs
+   - Washington Post: Border Patrol agent charged with murder in death of Alex Pretti in Minneapolis
+   - Wall Street Journal: The Challenges Minnesota Prosecutors Face Convicting a Federal Agent of Murder
+   - NBC News: Warrant issued for immigration agent charged in the killing of Alex Pretti
+   - PBS NewsHour: Minnesota charges against agent in Pretti killing set up state-federal legal battle
+   - New York Post: Minnesota’s anti-ICE case over Alex Pretti’s ‘murder’ is pure political farce
+   - Hindustan Times: The Challenges Minnesota Prosecutors Face Convicting a Federal Agent of Murder (reprint of Wall Street Journal)
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=0aa878acc233
+
+16. EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement
+   Covered by 15 outlets.
+   - CNA: Exclusive-Google to pay $1 billion, let schools opt out of AI mode in FTC settlement (reprint of Reuters)
+   - Reuters: EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement
+   - The Independent: Google says it will let schools using its search tool opt out of AI in an FTC settlement (reprint of AP)
+   - NBC News: Google backs down on forcing AI search on student devices
+   - AP: Google says it will let schools using its search tool opt out of AI in an FTC settlement
+   - Philadelphia Tribune: Google says it will let schools using its search tool opt out of AI in an FTC settlement (reprint of AP)
+   - PBS NewsHour: Google says it will allow schools using its search tool to opt out of AI in an FTC settlement
+   - CBS News: Google to pay $1 billion over kids' privacy, offer AI-free search
+   - Wall Street Journal: Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement
+   - Philadelphia Inquirer: Google says it will let schools using its search tool opt out of AI following a $1B settlement
+   - New York Times: Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.
+   - LAist: Google says it will let schools using its search tool opt out of AI in an FTC settlement (reprint of AP)
+   - UPI: Google capitulates on including AI in classrooms, pays $1B FTC fine
+   - The Hill: Google settles with FTC, will let schools opt out of AI mode
+   - South China Morning Post: Google to pay US$1 billion, let schools opt out of AI mode in US settlement
+   - BBC: Google to pay record $1bn over 'pushing' AI tools on children and schools
+   - Al Jazeera: Google agrees to $1bn settlement over AI use in schools
+   - Washington Post: Google will allow students to use search engine without AI in $1B settlement
+   - Japan Times: Google to pay $1 billion and let U.S. schools limit AI in searches
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=18a1ba84b317
+
+17. Russia, Ukraine swap more prisoners in Belarus
+   Covered by 14 outlets.
+   - The Hindu: Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap
+   - Kyiv Post: Trump Envoys Witkoff and Kushner Arrive in Belarus to Monitor POW Swap
+   - CNN: US special envoys Witkoff and Kushner arrive in Belarus
+   - DW: Ukraine: US hails record prisoner swap as Russia's strikes continue
+   - New York Daily News: Russia and Ukraine swap 502 prisoners on each side in deal overseen by US envoys, officials say
+   - Ahram Online: US envoys in Belarus for Ukraine-Russia POW swap - War in Ukraine - World
+   - Meduza: U.S. envoys Kushner and Witkoff arrive in Belarus, meet with Russian, Ukrainian officials
+   - Xinhua: Russia, Ukraine swap more prisoners in Belarus
+   - ABC Australia: Trump envoys visit latest POW swap between Russia and Ukraine
+   - TASS: Meeting between Russia, US, Ukraine, Belarus officials during POW swap: statements
+   - AP: Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch
+   - Philadelphia Inquirer: Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch (reprint of AP)
+   - Kyiv Independent: Ukraine war latest: Ukraine returns 1002 POWs over 2 days in biggest prisoner exchange of Russia's war
+   - PBS NewsHour: Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch (reprint of AP)
+   - CBS News: U.S. envoys meet Russian, Ukrainian officials during prisoner swap
+   - Dawn: US envoys in Belarus for Ukraine-Russia POW swap
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=060a102416cc
+
+18. Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump
+   Covered by 13 outlets.
+   - NBC News: Supreme Court agrees to hear Trump’s bid to toss $83 million E. Jean Carroll verdict
+   - Wall Street Journal: Supreme Court Takes Appeal of $83 Million E. Jean Carroll Verdict Against Trump
+   - The Hill: Supreme Court agrees to hear DOJ appeal of E. Jean Carroll verdict
+   - South China Morning Post: Supreme Court to hear Trump’s appeal of US$83 million E. Jean Carroll verdict
+   - Stuff (NZ): Supreme Court will hear appeal of $155 million verdict won by writer E Jean Carroll against Trump
+   - CBS News: Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case
+   - PBS NewsHour: Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump (reprint of AP)
+   - Le Monde (English): US Supreme Court agrees to hear Trump DOJ's appeal in E. Jean Carroll sexual assault case
+   - New York Times: Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll
+   - AP: Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump
+   - Philadelphia Inquirer: Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump (reprint of AP)
+   - ABC Australia: Supreme Court to hear Trump's appeal of $129m verdict won by E Jean Carroll
+   - Al Jazeera: US Supreme Court to review DOJ push to shield Trump from defamation verdict
+   - NPR: Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict
+   - CNN: Supreme Court takes up Trump’s appeal of E. Jean Carroll Verdict
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=0a733a7f0199
+
+19. UN chief advises successor to remain independent
+   Covered by 13 outlets.
+   - El País (English): Time is running out in the race for the UN: Deadlock among major powers increases likelihood of an interim leadership
+   - Al-Monitor: UN Security Council meets in last-ditch effort to break deadlock over UN chief
+   - TASS: UN chief advises successor to remain independent
+   - Middle East Eye: UAE's Nusseibeh no closer to secretary general role with UN Security Council divided
+   - The Jerusalem Post: UN Security Council fails to break deadlock over UN chief (reprint of Reuters)
+   - The Independent: With time running out, UN fails to agree on a successor to Guterres for the 11th time (reprint of AP)
+   - Reuters: UN Security Council fails to break deadlock over UN chief
+   - Arab News: With time running out, UN fails to agree on a successor to Guterres for the 11th time (reprint of AP)
+   - The Guardian: UN faces leadership vacuum as security council deadlock exposes divisions
+   - Financial Times: UN Security Council deadlocked over choice of next secretary-general
+   - The National (UAE): Who will lead the UN if major powers fail to agree on next secretary general?
+   - Philadelphia Inquirer: With time running out, UN fails to agree on a successor to Guterres for the 11th time (reprint of AP)
+   - AP: With time running out, UN fails to agree on a successor to Guterres for the 11th time
+   - Al Jazeera: Security Council fails to break deadlock over next UN secretary-general
+   - Xinhua: Xinhua News | UN Security Council holds 11th straw poll on secretary-general candidates
+   - DW: Security Council continues to be in deadlock over next UN chief
+   - Euronews: UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote
+   - Daily Monitor (Uganda): UN Security Council fails to break deadlock over UN chief (reprint of Reuters)
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=16b7258cb8ae
+
+20. New York AG probes Nvidia board's knowledge of Huang affairs, source says
+   Covered by 12 outlets.
+   - Reuters: New York AG probes Nvidia board's knowledge of Huang affairs, source says
+   - New York Times: New York’s Attorney General Opens Investigation Into Nvidia
+   - New York Daily News: AG Letitia James launches state probe of Nvidia board, Huang
+   - CNN: New York Attorney General Letitia James opened probe into Nvidia
+   - NBC News: New York Attorney General Letitia James investigating Nvidia, source says
+   - The Hill: New York attorney general opens probe into Nvidia scandal
+   - CBS News: NY attorney general probing Nvidia over Jensen Huang, Megaspeed
+   - Mother Jones: Letitia James Is Investigating Nvidia Where the Feds Won’t
+   - ABC News: Nvidia's Jensen Huang under investigation by NY attorney general: Sources
+   - Philadelphia Inquirer: New York’s attorney general opens investigation into Nvidia (reprint of New York Times)
+   - Hindustan Times: Nvidia’s legal troubles mount as New York opens probe into CEO Jensen Huang’s affairs
+   - Al Jazeera: New York AG probes Nvidia board on CEO’s affair
+   - UPI: N.Y. AG Letitia James investigating Nvidia board over Huang, Megaspeed
+   - Washington Post: New York’s attorney general opens investigation into Nvidia (reprint of New York Times)
+   https://chrisqtruong.github.io/coverage-index/#d=2026-12-16&c=033a62e1f5b6
